@@ -44,10 +44,5 @@ def lookup_order(order_id: str) -> str:
     return json.dumps(safe_order_data,indent=2)
 
 if __name__ == "__main__":
-    # Test normalization
+    # Test 
     print(lookup_order.invoke("ORD-1004"))
-
-# if __name__ == "__main__":
-#     # Let's test the specific exception order you found!
-#     print("Testing Exception Order:")
-#     print(lookup_order.invoke("ORD-1010")
